@@ -1,0 +1,34 @@
+[
+  {
+    "id": "miss-t4wkl",
+    "streetId": "st-vidya-4th",
+    "wardNumber": 29,
+    "locality": "Vidyanagara",
+    "streetName": "4th Cross, Near BIET Road & UBDT Park",
+    "assignedVehicleReg": "KA-17-G-5501",
+    "notes": "Citizen reported missed tipper pickup on 4th Cross, Near BIET Road & UBDT Park (Ward 29 · Ward 29 · Vidyanagara).",
+    "photoDataUrl": null,
+    "status": "reported",
+    "linkedCityPulseReportId": "rep-1796136229601-muce",
+    "dateKey": "2026-12-01",
+    "createdAt": "2026-12-01T14:43:49.604Z",
+    "updatedAt": "2026-12-01T14:43:49.604Z",
+    "isDemo": false
+  },
+  {
+    "id": "miss-demo-1",
+    "streetId": "st-shamanur-main",
+    "wardNumber": 35,
+    "locality": "Shamanur / SS Layout",
+    "streetName": "Shamanur Main Rd, Near S.S. Mall & Bapuji Auditorium",
+    "assignedVehicleReg": "KA-17-G-5504",
+    "notes": "Auto-tipper skipped inner cross-lane due to parked construction truck at 7:45 AM.",
+    "photoDataUrl": null,
+    "status": "dispatched",
+    "linkedCityPulseReportId": null,
+    "dateKey": "2026-11-27",
+    "createdAt": "2026-11-27T02:20:00Z",
+    "updatedAt": "2026-11-27T03:05:00Z",
+    "isDemo": true
+  }
+]
